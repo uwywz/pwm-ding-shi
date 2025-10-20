@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"ding-shi\startup_stm32f103xb.o"
+"ding-shi\main.o"
+"ding-shi\gpio.o"
+"ding-shi\tim.o"
+"ding-shi\usart.o"
+"ding-shi\stm32f1xx_it.o"
+"ding-shi\stm32f1xx_hal_msp.o"
+"ding-shi\stm32f1xx_hal_gpio_ex.o"
+"ding-shi\stm32f1xx_hal_tim.o"
+"ding-shi\stm32f1xx_hal_tim_ex.o"
+"ding-shi\stm32f1xx_hal.o"
+"ding-shi\stm32f1xx_hal_rcc.o"
+"ding-shi\stm32f1xx_hal_rcc_ex.o"
+"ding-shi\stm32f1xx_hal_gpio.o"
+"ding-shi\stm32f1xx_hal_dma.o"
+"ding-shi\stm32f1xx_hal_cortex.o"
+"ding-shi\stm32f1xx_hal_pwr.o"
+"ding-shi\stm32f1xx_hal_flash.o"
+"ding-shi\stm32f1xx_hal_flash_ex.o"
+"ding-shi\stm32f1xx_hal_exti.o"
+"ding-shi\stm32f1xx_hal_uart.o"
+"ding-shi\system_stm32f1xx.o"
+--strict --scatter "ding-shi\ding-shi.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ding-shi.map" -o ding-shi\ding-shi.axf

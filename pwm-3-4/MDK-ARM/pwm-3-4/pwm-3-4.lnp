@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"pwm-3-4\startup_stm32f103xb.o"
+"pwm-3-4\main.o"
+"pwm-3-4\gpio.o"
+"pwm-3-4\tim.o"
+"pwm-3-4\stm32f1xx_it.o"
+"pwm-3-4\stm32f1xx_hal_msp.o"
+"pwm-3-4\stm32f1xx_hal_gpio_ex.o"
+"pwm-3-4\stm32f1xx_hal_tim.o"
+"pwm-3-4\stm32f1xx_hal_tim_ex.o"
+"pwm-3-4\stm32f1xx_hal.o"
+"pwm-3-4\stm32f1xx_hal_rcc.o"
+"pwm-3-4\stm32f1xx_hal_rcc_ex.o"
+"pwm-3-4\stm32f1xx_hal_gpio.o"
+"pwm-3-4\stm32f1xx_hal_dma.o"
+"pwm-3-4\stm32f1xx_hal_cortex.o"
+"pwm-3-4\stm32f1xx_hal_pwr.o"
+"pwm-3-4\stm32f1xx_hal_flash.o"
+"pwm-3-4\stm32f1xx_hal_flash_ex.o"
+"pwm-3-4\stm32f1xx_hal_exti.o"
+"pwm-3-4\system_stm32f1xx.o"
+--strict --scatter "pwm-3-4\pwm-3-4.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "pwm-3-4.map" -o pwm-3-4\pwm-3-4.axf
